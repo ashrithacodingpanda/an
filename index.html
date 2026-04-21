@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>Aashu's Animal Information World</title>
+
+    <style>
+        body {
+            font-family: cursive;
+            margin: 0;
+            background: #f4f8ff;
+        }
+
+        header {
+            background: #4CAF50;
+            color: white;
+            text-align: center;
+            padding: 25px;
+            font-family: cursive;
+        }
+
+        nav {
+            background: #333;
+            text-align: center;
+            padding: 12px;
+            font-family: cursive;
+        }
+
+        nav a {
+            color: white;
+            margin: 15px;
+            text-decoration: none;
+            font-weight: bold;
+            cursor: pointer;
+            font-family: cursive;
+        }
+
+        nav a:hover {
+            color: yellow;
+        }
+
+        section {
+            display: none;
+            padding: 30px;
+        }
+
+        .active {
+            display: block;
+        }
+
+        .animal {
+            background: white;
+            padding: 15px;
+            margin: 12px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px #ccc;
+            font-size: 18px;
+            font-family: cursive;
+        }
+
+        .gallery img {
+            width: 230px;
+            margin: 10px;
+            border-radius: 10px;
+        }
+
+        footer {
+            background: #222;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 30px;
+            font-family: ;
+        }
+    </style>
+
+    <script>
+
+        function showPage(page) {
+
+            var sections = document.querySelectorAll("section");
+
+            sections.forEach(function (sec) {
+                sec.classList.remove("active");
+            });
+
+            document.getElementById(page).classList.add("active");
+
+        }
+
+        window.onload = function () {
+            showPage("home");
+        }
+
+    </script>
+
+</head>
+
+<body>
+
+    <header>
+
+        <h1>🐾 Aashu's Animal Information World</h1>
+        <p>Explore amazing animals from around the planet</p>
+
+    </header>
+
+    <nav>
+
+        <a onclick="showPage('home')">🏠 Home</a>
+        <a onclick="showPage('animals')">🐾 Animals</a>
+        <a onclick="showPage('gallery')">🖼 Gallery</a>
+        <a onclick="showPage('about')">ℹ About</a>
+
+    </nav>
+
+
+    <section id="home" class="active">
+
+        <h2>Welcome</h2>
+
+        <p>
+            Animals are fascinating creatures that live all around our planet.
+            From the deepest oceans to the tallest forests, animals are an
+            important part of nature. This website helps you explore and
+            learn about many interesting animals.
+        </p>
+
+        <img src="https://upload.wikimedia.org/wikipedia/commons/0/0f/Grosser_Panda.JPG" width="350">
+
+        <p>
+            Use the menu above to explore different animals, see images,
+            and learn fun facts about wildlife.
+        </p>
+
+    </section>
+
+
+    <section id="animals">
+
+        <h2>Animal Information</h2>
+
+        <div class="animal">🐼 <b>Panda</b><br>Pandas live in China and eat bamboo.</div>
+        <div class="animal">🐯 <b>Tiger</b><br>Tigers are powerful striped big cats.</div>
+        <div class="animal">🦁 <b>Lion</b><br>Lions are known as the king of the jungle.</div>
+        <div class="animal">🐘 <b>Elephant</b><br>Elephants are the largest land animals.</div>
+        <div class="animal">🐬 <b>Dolphin</b><br>Dolphins are intelligent sea mammals.</div>
+        <div class="animal">🦒 <b>Giraffe</b><br>Giraffes have the longest necks.</div>
+        <div class="animal">🦘 <b>Kangaroo</b><br>Kangaroos carry babies in a pouch.</div>
+        <div class="animal">🦓 <b>Zebra</b><br>Zebras have unique black and white stripes.</div>
+        <div class="animal">🐧 <b>Penguin</b><br>Penguins swim very well in cold oceans.</div>
+        <div class="animal">🐨 <b>Koala</b><br>Koalas eat eucalyptus leaves.</div>
+        <div class="animal">🐺 <b>Wolf</b><br>Wolves live and hunt in packs.</div>
+        <div class="animal">🦊 <b>Fox</b><br>Foxes are clever animals with bushy tails.</div>
+        <div class="animal">🐻 <b>Bear</b><br>Bears are strong mammals found in forests.</div>
+        <div class="animal">🐆 <b>Cheetah</b><br>Cheetahs are the fastest land animals.</div>
+        <div class="animal">🐆 <b>Leopard</b><br>Leopards are excellent climbers.</div>
+        <div class="animal">🦉 <b>Owl</b><br>Owls are night birds with great vision.</div>
+        <div class="animal">🦅 <b>Eagle</b><br>Eagles have powerful wings and eyesight.</div>
+        <div class="animal">🐰 <b>Rabbit</b><br>Rabbits have long ears and strong legs.</div>
+        <div class="animal">🐎 <b>Horse</b><br>Horses are fast animals used for riding.</div>
+        <div class="animal">🐫 <b>Camel</b><br>Camels survive in deserts.</div>
+        <div class="animal">🦈 <b>Shark</b><br>Sharks are top ocean predators.</div>
+        <div class="animal">🐙 <b>Octopus</b><br>Octopuses have eight flexible arms.</div>
+        <div class="animal">🐸 <b>Frog</b><br>Frogs live both in water and land.</div>
+        <div class="animal">🐍 <b>Snake</b><br>Snakes move by slithering.</div>
+        <div class="animal">🐊 <b>Crocodile</b><br>Crocodiles are strong river reptiles.</div>
+        <div class="animal">🦌 <b>Deer</b><br>Deer are gentle forest animals.</div>
+        <div class="animal">🐒 <b>Monkey</b><br>Monkeys are playful tree animals.</div>
+        <div class="animal">🦍 <b>Gorilla</b><br>Gorillas are the largest primates.</div>
+        <div class="animal">🦚 <b>Peacock</b><br>Peacocks have colorful feathers.</div>
+        <div class="animal">🦜 <b>Parrot</b><br>Parrots can mimic human sounds.</div>
+
+    </section>
+
+
+    <section id="gallery">
+
+        <h2>Animal Gallery</h2>
+
+        <div class="gallery">
+
+            <img src="https://upload.wikimedia.org/wikipedia/commons/0/0f/Grosser_Panda.JPG">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/5/56/Tiger.50.jpg">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/7/73/Lion_waiting_in_Namibia.jpg">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/3/37/African_Bush_Elephant.jpg">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/9/94/Giraffe_standing.jpg">
+
+        </div>
+
+    </section>
+
+
+    <section id="about">
+
+        <h2>About This Website</h2>
+
+        <p>
+            This website was created by Aashu as a coding project to share
+            information about animals from different parts of the world.
+        </p>
+
+        <p>
+            Animals are important to nature and learning about them helps
+            us understand our planet better and to save animals.
+        </p>
+
+    </section>
+
+
+    <footer>
+
+        Website Created by Aashu 🐾
+
+    </footer>
+
+</body>
+
+</html>
